@@ -1,0 +1,123 @@
+.container {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.tableWrapper {
+  background: var(--color-surface);
+  border-radius: 1.5rem;
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background: var(--color-bg);
+  text-align: left;
+  padding: 1.25rem 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.table td {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.productInfo {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.productImg {
+  width: 50px;
+  height: 50px;
+  border-radius: 0.75rem;
+  object-fit: cover;
+  background: var(--color-bg);
+}
+
+.productName {
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 0.25rem;
+}
+
+.productMeta {
+  font-size: 0.8rem;
+  color: var(--color-text-faint);
+}
+
+.badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status_live { background: #d1fae5; color: #065f46; }
+.status_pending { background: #fef3c7; color: #92400e; }
+.status_rejected { background: #fee2e2; color: #991b1b; }
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.actionBtn {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 1.1rem;
+}
+
+.actionBtn:hover {
+  background: var(--color-bg);
+  border-color: var(--color-primary);
+  transform: scale(1.1);
+}
+
+.deleteBtn:hover {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.emptyIcon {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .table {
+    display: block;
+    overflow-x: auto;
+  }
+}

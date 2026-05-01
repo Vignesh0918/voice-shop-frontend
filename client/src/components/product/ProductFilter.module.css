@@ -1,0 +1,80 @@
+.filter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding-right: var(--space-4);
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.option:hover {
+  color: var(--color-primary);
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid var(--color-border-dark);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.checked .checkbox {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #1C1C1E;
+}
+
+.priceRange {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.inputs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-2);
+  font-size: 13px;
+}
+
+.divider {
+  color: var(--color-text-faint);
+}
+
+@media (max-width: 768px) {
+  .filter {
+    padding-right: 0;
+  }
+}

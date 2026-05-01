@@ -1,0 +1,38 @@
+.button {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  border: none;
+  background: var(--color-primary);
+  color: #1C1C1E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  box-shadow: var(--shadow-gold);
+}
+
+.button:hover {
+  transform: scale(1.05);
+}
+
+.listening {
+  background: var(--color-error);
+  color: #FFFFFF;
+}
+
+.ripple {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  opacity: 0.6;
+  z-index: -1;
+  animation: ripple 1.5s ease-out infinite;
+}
+
+.listening .ripple {
+  background: var(--color-error);
+}
